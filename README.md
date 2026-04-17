@@ -27,7 +27,7 @@ This project is an industry-aligned **Decision Support System** designed to help
 *Figure 1: Automated replenishment alert system.*
 
 ## ⚙️ Installation & Usage
-1. Clone the repo: `git clone https://github.com/YOUR_USERNAME/Retail-Inventory-AI-Optimizer.git`
+1. Clone the repo: `git clone https://github.com/AseemTapase123/Retail-Inventory-AI-Optimizer.git`
 2. Install dependencies: `pip install -r requirements.txt`
 3. Run the app: `streamlit run app.py`
 
